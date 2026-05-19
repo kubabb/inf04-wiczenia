@@ -1,0 +1,36 @@
+.app {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.switches {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.photo-card {
+  width: 250px;
+}
+
+.photo {
+  width: 100%;
+  border-radius: 10px;
+  margin: 5px;
+  display: block;
+}
+
+button {
+  background: #2e8b57;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
